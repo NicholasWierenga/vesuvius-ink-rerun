@@ -1,0 +1,75 @@
+{
+  "candidate_sha256": "cca3f99c26dcfd16d8511f93cd123297e64c05db0449726d41b809c58716c483",
+  "checks": {
+    "ink_16385": {
+      "bands": 3,
+      "exclusions": 2,
+      "matches_reference": true,
+      "success": true,
+      "wall_ns": 764967700
+    },
+    "ink_40960": {
+      "bands": 5,
+      "exclusions": 2,
+      "matches_reference": true,
+      "success": true,
+      "wall_ns": 1336472200
+    },
+    "make_seal_16385": {
+      "success": true,
+      "wall_ns": 497518600
+    },
+    "make_seal_40960": {
+      "success": true,
+      "wall_ns": 804680900
+    },
+    "missing_ink": {
+      "success": false,
+      "wall_ns": 390508700
+    },
+    "missing_seal": {
+      "success": false,
+      "wall_ns": 394579000
+    },
+    "seal_16385": {
+      "bands": 3,
+      "exclusions": 2,
+      "matches_reference": true,
+      "success": true,
+      "wall_ns": 520495200
+    },
+    "seal_40960": {
+      "bands": 5,
+      "exclusions": 2,
+      "matches_reference": true,
+      "success": true,
+      "wall_ns": 766839200
+    },
+    "stage_clean": {
+      "matches_reference": true,
+      "success": true,
+      "wall_ns": 514208300
+    },
+    "stage_gap": {
+      "success": false,
+      "wall_ns": 386940900
+    },
+    "stage_mixed": {
+      "matches_reference": true,
+      "success": true,
+      "wall_ns": 446902400
+    },
+    "swapped_ink": {
+      "success": false,
+      "wall_ns": 731944100
+    },
+    "swapped_seal": {
+      "success": false,
+      "wall_ns": 706130200
+    },
+    "unbound": {
+      "success": false,
+      "wall_ns": 363832700
+    }
+  }
+}

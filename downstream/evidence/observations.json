@@ -1,0 +1,182 @@
+[
+  {
+    "bytes": 2841460,
+    "figures": 5,
+    "files": 4,
+    "html": {
+      "cpu_ns": 2656250000,
+      "wall_ns": 2714084600
+    },
+    "method": "manual_html",
+    "setup": {
+      "cpu_ns": 0,
+      "wall_ns": 9980200
+    },
+    "trial": 0
+  },
+  {
+    "bytes": 2863812,
+    "figures": 5,
+    "files": 7,
+    "html": {
+      "cpu_ns": 1953125000,
+      "wall_ns": 2006591200
+    },
+    "method": "manual_complete",
+    "setup": {
+      "cpu_ns": 15625000,
+      "wall_ns": 15263000
+    },
+    "trial": 0
+  },
+  {
+    "bytes": 2863812,
+    "figures": 5,
+    "files": 7,
+    "html": {
+      "cpu_ns": 1937500000,
+      "wall_ns": 1973301000
+    },
+    "method": "rebuild",
+    "setup": {
+      "cpu_ns": 1468750000,
+      "wall_ns": 1464281800
+    },
+    "trial": 0
+  },
+  {
+    "bytes": 2863812,
+    "figures": 5,
+    "files": 7,
+    "html": {
+      "cpu_ns": 1781250000,
+      "wall_ns": 1792234300
+    },
+    "method": "manual_complete",
+    "setup": {
+      "cpu_ns": 15625000,
+      "wall_ns": 18813000
+    },
+    "trial": 1
+  },
+  {
+    "bytes": 2863812,
+    "figures": 5,
+    "files": 7,
+    "html": {
+      "cpu_ns": 2000000000,
+      "wall_ns": 1995494300
+    },
+    "method": "rebuild",
+    "setup": {
+      "cpu_ns": 1265625000,
+      "wall_ns": 1308920600
+    },
+    "trial": 1
+  },
+  {
+    "bytes": 2841460,
+    "figures": 5,
+    "files": 4,
+    "html": {
+      "cpu_ns": 1781250000,
+      "wall_ns": 1786324000
+    },
+    "method": "manual_html",
+    "setup": {
+      "cpu_ns": 15625000,
+      "wall_ns": 9841700
+    },
+    "trial": 1
+  },
+  {
+    "bytes": 2863812,
+    "figures": 5,
+    "files": 7,
+    "html": {
+      "cpu_ns": 1921875000,
+      "wall_ns": 1979985900
+    },
+    "method": "rebuild",
+    "setup": {
+      "cpu_ns": 1437500000,
+      "wall_ns": 1440264900
+    },
+    "trial": 2
+  },
+  {
+    "bytes": 2841460,
+    "figures": 5,
+    "files": 4,
+    "html": {
+      "cpu_ns": 1843750000,
+      "wall_ns": 1858755000
+    },
+    "method": "manual_html",
+    "setup": {
+      "cpu_ns": 0,
+      "wall_ns": 14112700
+    },
+    "trial": 2
+  },
+  {
+    "bytes": 2863812,
+    "figures": 5,
+    "files": 7,
+    "html": {
+      "cpu_ns": 1890625000,
+      "wall_ns": 1909629600
+    },
+    "method": "manual_complete",
+    "setup": {
+      "cpu_ns": 15625000,
+      "wall_ns": 18889400
+    },
+    "trial": 2
+  },
+  {
+    "bytes": 2841460,
+    "figures": 5,
+    "files": 4,
+    "html": {
+      "cpu_ns": 2093750000,
+      "wall_ns": 2139979900
+    },
+    "method": "manual_html",
+    "setup": {
+      "cpu_ns": 15625000,
+      "wall_ns": 14517600
+    },
+    "trial": 3
+  },
+  {
+    "bytes": 2863812,
+    "figures": 5,
+    "files": 7,
+    "html": {
+      "cpu_ns": 1953125000,
+      "wall_ns": 1954628300
+    },
+    "method": "manual_complete",
+    "setup": {
+      "cpu_ns": 15625000,
+      "wall_ns": 20210700
+    },
+    "trial": 3
+  },
+  {
+    "bytes": 2863812,
+    "figures": 5,
+    "files": 7,
+    "html": {
+      "cpu_ns": 2093750000,
+      "wall_ns": 2106397500
+    },
+    "method": "rebuild",
+    "setup": {
+      "cpu_ns": 1359375000,
+      "wall_ns": 1393458900
+    },
+    "trial": 3
+  }
+]

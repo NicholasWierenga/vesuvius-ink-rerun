@@ -1,0 +1,124 @@
+{
+  "clean": [
+    {
+      "height": 512,
+      "name": "w001-004_flat.000.jpg",
+      "old": false,
+      "sha256": "2a70af80299d96d367d7d016d4bd1442fbf700cc08bb0d380fac404e1988fdea",
+      "start": 0,
+      "width": 16384
+    },
+    {
+      "height": 512,
+      "name": "w001-004_flat.001.jpg",
+      "old": false,
+      "sha256": "fbc202efa625a276ba722415e1eb15eae543d280cf5c418968247912c1bebf1f",
+      "start": 16384,
+      "width": 8192
+    }
+  ],
+  "gap": [
+    {
+      "height": 512,
+      "name": "w001-004_flat.000.jpg",
+      "old": false,
+      "sha256": "2a70af80299d96d367d7d016d4bd1442fbf700cc08bb0d380fac404e1988fdea",
+      "start": 0,
+      "width": 16384
+    },
+    {
+      "height": 512,
+      "name": "w001-004_flat.001.jpg",
+      "old": false,
+      "sha256": "4776db86cda6b58ccab9b609837cca48383b3e4641c04ef50ba1baf338c56081",
+      "start": 16384,
+      "width": 16384
+    },
+    {
+      "height": 512,
+      "name": "w001-004_flat.002.jpg",
+      "old": false,
+      "sha256": "a509761c22ce67da8ac66786264ccced62579258bd3ef43da843b349b5b0d343",
+      "start": 32768,
+      "width": 4096
+    }
+  ],
+  "manual": [
+    {
+      "height": 512,
+      "name": "w001-004_flat.000.jpg",
+      "old": false,
+      "sha256": "2a70af80299d96d367d7d016d4bd1442fbf700cc08bb0d380fac404e1988fdea",
+      "start": 0,
+      "width": 16384
+    },
+    {
+      "height": 512,
+      "name": "w001-004_flat.001.jpg",
+      "old": false,
+      "sha256": "fbc202efa625a276ba722415e1eb15eae543d280cf5c418968247912c1bebf1f",
+      "start": 16384,
+      "width": 8192
+    }
+  ],
+  "mixed": [
+    {
+      "height": 512,
+      "name": "w001-003_flat.000.jpg",
+      "old": true,
+      "sha256": "59677d82448185a0acf75608282e430c33e09bef93e565010597e0f4812b9249",
+      "start": 0,
+      "width": 16384
+    },
+    {
+      "height": 512,
+      "name": "w001-003_flat.001.jpg",
+      "old": true,
+      "sha256": "029d4083e2ebd256b6e6fa9fd93aea58a549cfd893f632ae5d0e7ac50402798d",
+      "start": 16384,
+      "width": 4096
+    },
+    {
+      "height": 512,
+      "name": "w001-004_flat.000.jpg",
+      "old": false,
+      "sha256": "2a70af80299d96d367d7d016d4bd1442fbf700cc08bb0d380fac404e1988fdea",
+      "start": 0,
+      "width": 16384
+    },
+    {
+      "height": 512,
+      "name": "w001-004_flat.001.jpg",
+      "old": false,
+      "sha256": "fbc202efa625a276ba722415e1eb15eae543d280cf5c418968247912c1bebf1f",
+      "start": 16384,
+      "width": 8192
+    }
+  ],
+  "whole": [
+    {
+      "height": 512,
+      "name": "w001-004_flat.000.jpg",
+      "old": false,
+      "sha256": "2a70af80299d96d367d7d016d4bd1442fbf700cc08bb0d380fac404e1988fdea",
+      "start": 0,
+      "width": 16384
+    },
+    {
+      "height": 512,
+      "name": "w001-004_flat.001.jpg",
+      "old": false,
+      "sha256": "4776db86cda6b58ccab9b609837cca48383b3e4641c04ef50ba1baf338c56081",
+      "start": 16384,
+      "width": 16384
+    },
+    {
+      "height": 512,
+      "name": "w001-004_flat.002.jpg",
+      "old": false,
+      "sha256": "a509761c22ce67da8ac66786264ccced62579258bd3ef43da843b349b5b0d343",
+      "start": 32768,
+      "width": 4096
+    }
+  ]
+}

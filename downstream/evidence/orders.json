@@ -1,0 +1,167 @@
+{
+  "clean": {
+    "gray_sha256": "374bcab09fa6d5c0053dfb0ac998bb2a3efae5b20c08f889a6cbf0ededb0f19f",
+    "order": [
+      [
+        "w001-004_flat.000.jpg",
+        0,
+        16384
+      ],
+      [
+        "w001-004_flat.001.jpg",
+        16384,
+        24576
+      ]
+    ],
+    "probability_sha256": "e7867c1bf9ed7bfe76bdd7380f2136356530dc44dc4495589ab0dee54d7c1be5",
+    "scores": {
+      "col_count": 23,
+      "col_median_width_px": 898,
+      "col_score": 0.9071623581444854,
+      "fg_fraction": 0.18192291259765625,
+      "fg_pixels": 2289120,
+      "height": 512,
+      "line_median_pitch_px": 96,
+      "line_score": 1.0,
+      "source": "2 tiles: w001-004_flat.000.jpg .. w001-004_flat.001.jpg",
+      "strip": "w001-004_flat",
+      "total_pixels": 12582912,
+      "width": 24576
+    }
+  },
+  "gap": {
+    "gray_sha256": "1fe6be9b41ac6847a52ac8a0ec40bb11aee8014cc8910ce74c902eefc0e22a5b",
+    "order": [
+      [
+        "w001-004_flat.000.jpg",
+        0,
+        16384
+      ],
+      [
+        "w001-004_flat.002.jpg",
+        16384,
+        20480
+      ]
+    ],
+    "probability_sha256": "5a1cf478b0481171dfed85d40501cc00fa2f3007996adf0b4a7f3ae3e13d3f93",
+    "scores": {
+      "col_count": 19,
+      "col_median_width_px": 898,
+      "col_score": 0.9072337552147111,
+      "fg_fraction": 0.181549072265625,
+      "fg_pixels": 1903680,
+      "height": 512,
+      "line_median_pitch_px": 96,
+      "line_score": 1.0,
+      "source": "2 tiles: w001-004_flat.000.jpg .. w001-004_flat.002.jpg",
+      "strip": "w001-004_flat",
+      "total_pixels": 10485760,
+      "width": 20480
+    }
+  },
+  "manual": {
+    "gray_sha256": "374bcab09fa6d5c0053dfb0ac998bb2a3efae5b20c08f889a6cbf0ededb0f19f",
+    "order": [
+      [
+        "w001-004_flat.000.jpg",
+        0,
+        16384
+      ],
+      [
+        "w001-004_flat.001.jpg",
+        16384,
+        24576
+      ]
+    ],
+    "probability_sha256": "e7867c1bf9ed7bfe76bdd7380f2136356530dc44dc4495589ab0dee54d7c1be5",
+    "scores": {
+      "col_count": 23,
+      "col_median_width_px": 898,
+      "col_score": 0.9071623581444854,
+      "fg_fraction": 0.18192291259765625,
+      "fg_pixels": 2289120,
+      "height": 512,
+      "line_median_pitch_px": 96,
+      "line_score": 1.0,
+      "source": "2 tiles: w001-004_flat.000.jpg .. w001-004_flat.001.jpg",
+      "strip": "w001-004_flat",
+      "total_pixels": 12582912,
+      "width": 24576
+    }
+  },
+  "mixed": {
+    "gray_sha256": "32fbac12c70c0b82ed312a267316b463ff68c09d038adf3a277cf0e16f2ef431",
+    "order": [
+      [
+        "w001-003_flat.000.jpg",
+        0,
+        16384
+      ],
+      [
+        "w001-004_flat.000.jpg",
+        16384,
+        32768
+      ],
+      [
+        "w001-003_flat.001.jpg",
+        32768,
+        36864
+      ],
+      [
+        "w001-004_flat.001.jpg",
+        36864,
+        45056
+      ]
+    ],
+    "probability_sha256": "c2ca4481a72905423a8643bb6b111ba9b51067a0fcd1be34366ee7d56bc01a94",
+    "scores": {
+      "col_count": 48,
+      "col_median_width_px": 446,
+      "col_score": 0.46279343884345814,
+      "fg_fraction": 0.14792008833451706,
+      "fg_pixels": 3412320,
+      "height": 512,
+      "line_median_pitch_px": 57,
+      "line_score": 0.5887640085811401,
+      "source": "4 tiles: w001-003_flat.000.jpg .. w001-004_flat.001.jpg",
+      "strip": "w001-003_flat",
+      "total_pixels": 23068672,
+      "width": 45056
+    }
+  },
+  "whole": {
+    "gray_sha256": "8fc2e5eaefc6ecf99dbf96a0b8878b92b8d4be859093c1d91a7aa8f5ca75ab5a",
+    "order": [
+      [
+        "w001-004_flat.000.jpg",
+        0,
+        16384
+      ],
+      [
+        "w001-004_flat.001.jpg",
+        16384,
+        32768
+      ],
+      [
+        "w001-004_flat.002.jpg",
+        32768,
+        36864
+      ]
+    ],
+    "probability_sha256": "dd4f5bee0749306d9763e1e39ce5de685a7115fdcae135d9655153f7b18de012",
+    "scores": {
+      "col_count": 34,
+      "col_median_width_px": 898,
+      "col_score": 0.9071623860551186,
+      "fg_fraction": 0.18192291259765625,
+      "fg_pixels": 3433680,
+      "height": 512,
+      "line_median_pitch_px": 96,
+      "line_score": 1.0,
+      "source": "3 tiles: w001-004_flat.000.jpg .. w001-004_flat.002.jpg",
+      "strip": "w001-004_flat",
+      "total_pixels": 18874368,
+      "width": 36864
+    }
+  }
+}

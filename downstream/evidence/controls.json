@@ -1,0 +1,80 @@
+{
+  "padding_bands": [
+    {
+      "changed_rgb_pixels": 0,
+      "clean_sha256": "a939f7fd1ef01340bb6c6b0a971cf4ac700d84bb9afe58b47f1edf2f6a69409b",
+      "figure_box_xyxy_exclusive": null,
+      "height": 277,
+      "observed_sha256": "a939f7fd1ef01340bb6c6b0a971cf4ac700d84bb9afe58b47f1edf2f6a69409b",
+      "same_jpeg": true,
+      "width": 1454,
+      "x0": 0,
+      "x1": 8192
+    },
+    {
+      "changed_rgb_pixels": 0,
+      "clean_sha256": "041d6287b4162ca4786fb07b9eef9d157b2c31a17bdf9771aa20e5f17037863a",
+      "figure_box_xyxy_exclusive": null,
+      "height": 277,
+      "observed_sha256": "041d6287b4162ca4786fb07b9eef9d157b2c31a17bdf9771aa20e5f17037863a",
+      "same_jpeg": true,
+      "width": 1456,
+      "x0": 8192,
+      "x1": 16384
+    },
+    {
+      "changed_rgb_pixels": 0,
+      "clean_sha256": "679c4db14699d024be0ae8de3debe0bc76c7e0bf5ea135f9d6126cd1604bf0e2",
+      "figure_box_xyxy_exclusive": null,
+      "height": 277,
+      "observed_sha256": "679c4db14699d024be0ae8de3debe0bc76c7e0bf5ea135f9d6126cd1604bf0e2",
+      "same_jpeg": true,
+      "width": 1446,
+      "x0": 16384,
+      "x1": 24576
+    },
+    {
+      "changed_rgb_pixels": 195976,
+      "clean_sha256": "059b0511a4f6285bbaf3c648f318d4a2f30743d7c229187b3076b06aedfbd629",
+      "figure_box_xyxy_exclusive": [
+        40,
+        31,
+        1441,
+        177
+      ],
+      "height": 277,
+      "observed_sha256": "0369165969d70d1a2383bd31764ca1f1cb931328a9620b8d8ae26f16e2603167",
+      "same_jpeg": false,
+      "width": 1446,
+      "x0": 24576,
+      "x1": 24577
+    }
+  ],
+  "same_tile_multiset": {
+    "col_score": [
+      0.46279343884345814,
+      0.45990502594791033
+    ],
+    "fg_fraction": [
+      0.14792008833451706,
+      0.14792008833451706
+    ],
+    "fg_pixels": [
+      3412320,
+      3412320
+    ],
+    "line_score": [
+      0.5887640085811401,
+      0.5878961390847613
+    ],
+    "total_pixels": [
+      23068672,
+      23068672
+    ]
+  },
+  "surplus_control": {
+    "candidate": "cca3f99c26dcfd16d8511f93cd123297e64c05db0449726d41b809c58716c483",
+    "code": 2,
+    "wrote": false
+  }
+}
